@@ -10,16 +10,19 @@
 
 **Web:** Next.js · React · TypeScript · Node.js · Prisma · Tailwind CSS
 **Mobile:** Kotlin (Android) · Flutter · Dart
-**AI & automation:** LLM APIs · Voice AI · Chatbots · CRM integration · Claude Code skills & agents
+**AI & automation:** LLM APIs · Voice AI · MCP & Agents · Chatbots · CRM integration · Claude Code skills
 
 ## 🚀 Open-source & public projects
 
 | Project | What it is | Stack |
 |---|---|---|
+| [TorobJoo (ترب‌جو)](https://github.com/fordi1/torobjoo) | AI-powered in-person shopping assistant for Tehran malls: night mode, store routing, real-time seller chat · [Live Demo](https://torobjoo.liara.run) · [Video](https://github.com/fordi1/torobjoo/blob/main/docs/media/ZeroDay_TorobJoo_Demo.mp4) | Next.js 16, React 19, TypeScript, Docker |
+| [Hamyar (همیار)](https://github.com/fordi1/hamyar) | AI Agent & Model Context Protocol (MCP) orchestration platform for automated workflows | TypeScript, MCP, Node.js |
+| [Wallex Scalper (والکس)](https://github.com/fordi1/wallex) | Automated crypto trading engine & real-time analytics dashboard | Python, Streamlit, Docker |
 | [RTS – Resume Tracking System](https://github.com/fordi1/resume-form) | Recruitment platform: no-code form builder, automated scoring, employer dashboard · [Live demo](https://resume-form-seven.vercel.app) | Next.js, Node.js, Prisma, TypeScript |
 | [Azmon (طراح آزمون)](https://github.com/fordi1/azmon) | Offline Android app for designing exams and exporting print-ready PDFs · [Cafe Bazaar](https://cafebazaar.ir/app/com.amirfordi.azmon) | Kotlin |
 | [Sodor (صدور)](https://github.com/fordi1/sodor) | Offline-first invoicing app for small businesses, with barcode scanning · [Cafe Bazaar](https://cafebazaar.ir/app/ir.peymanafzaligorouh.sodoor.invoice) | Kotlin |
-| [fordi-skill](https://github.com/fordi1/fordi-skill) | Persian-first Claude Code skill: from raw idea to clickable prototype | JavaScript, Tailwind |
+| [fordi-skill](https://github.com/fordi1/fordi-skill) | Persian-first Claude Code skill: from raw idea to clickable prototype · 34 passing tests | JavaScript, Tailwind |
 | [voice-ai](https://github.com/fordi1/voice-ai) | Self-hosted voice AI stack behind my telephone voice assistant | Go |
 
 ## 💼 Client & product work
