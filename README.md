@@ -1,43 +1,58 @@
-# سلام، من امیر فوردی‌ام 👋
+<a href="https://www.fordi.ir/en/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-phone.png">
+    <img src="assets/banner.png" alt="Fordi: AI agents, chatbots and voice AI for your business" width="100%">
+  </picture>
+</a>
 
-**مهندس هوش مصنوعی و متخصص اتوماسیون.** نرم‌افزار می‌سازم، از وب و اپ اندروید تا چت‌بات و دستیار صوتی، و کارهای دستی و تکراری کسب‌وکارها رو تبدیل می‌کنم به سیستم‌های خودکار.
+## Hi, I'm Fordi
 
-**Hi, I'm Amir Fordi.** A full-stack & mobile developer building AI-powered web and mobile apps and automating business workflows.
+AI engineer and full-stack developer. I turn slow, manual work into software that runs by itself: AI agents, chatbots, voice assistants, automation, and web and mobile apps.
 
-🌐 [fordi.ir](https://fordi.ir) · 💼 [LinkedIn](https://www.linkedin.com/in/hossein-dehkhodadadi/) · ✈️ [Telegram](https://t.me/amirfordi) · 📸 [Instagram](https://instagram.com/amirfordi)
+<p dir="rtl">سلام، فوردی هستم؛ مهندس هوش مصنوعی. کارهای دستی و تکراری کسب‌وکارها را به سیستم‌های خودکار تبدیل می‌کنم.</p>
 
-## 🛠 Tech stack
+**[Website](https://www.fordi.ir/en/)** · **[LinkedIn](https://www.linkedin.com/in/amir-fordi/)** · **[Telegram](https://t.me/amirfordi)** · **[Instagram](https://www.instagram.com/forditube/)** · **[forditube@gmail.com](mailto:forditube@gmail.com)**
 
-**Web:** Next.js · React · TypeScript · Node.js · Prisma · Tailwind CSS
-**Mobile:** Kotlin (Android) · Flutter · Dart
-**AI & automation:** LLM APIs · Voice AI · MCP & Agents · Chatbots · CRM integration · Claude Code skills
+## Selected projects
 
-## 🚀 Open-source & public projects
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/fordi1/torobjoo"><img src="assets/torobjoo.png" alt="TorobJoo"></a><br><b><a href="https://github.com/fordi1/torobjoo">TorobJoo</a></b><br>AI assistant for in-person shopping in Tehran: finds the product, the store and the route.<br><sub>Next.js · React · TypeScript · Docker</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/fordi1/hamyar"><img src="assets/hamyar.png" alt="Hamyar"></a><br><b><a href="https://github.com/fordi1/hamyar">Hamyar</a></b><br>DevOps agent for Liara Cloud: deploys, monitors and proposes fixes you approve.<br><sub>TypeScript · MCP</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/fordi1/eventora"><img src="assets/eventora.png" alt="Eventora"></a><br><b><a href="https://github.com/fordi1/eventora">Eventora</a></b> · <a href="https://eventora-fordi.vercel.app">Live</a><br>Persian ticket booking for concerts and events.<br><sub>Next.js · TypeScript · Supabase</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/fordi1/voice-ai"><img src="assets/voice-ai.png" alt="Voice AI assistant"></a><br><b><a href="https://github.com/fordi1/voice-ai">Voice AI</a></b><br>The self-hosted stack behind my phone assistant, based on the open-source Rapida.<br><sub>Go</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/fordi1/azmon"><img src="assets/azmon.png" alt="Azmon"></a><br><b><a href="https://github.com/fordi1/azmon">Azmon</a></b> · <a href="https://cafebazaar.ir/app/com.amirfordi.azmon">Cafe Bazaar</a><br>Offline exam designer for teachers with print-ready PDFs.<br><sub>Kotlin · Android</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/fordi1/sodor"><img src="assets/sodor.png" alt="Sodor"></a><br><b><a href="https://github.com/fordi1/sodor">Sodor</a></b> · <a href="https://cafebazaar.ir/app/ir.peymanafzaligorouh.sodoor.invoice">Cafe Bazaar</a><br>Offline invoicing for small businesses, with barcode scanning.<br><sub>Kotlin · Android</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/fordi1/resume-form"><img src="assets/rts.png" alt="RTS"></a><br><b><a href="https://github.com/fordi1/resume-form">RTS</a></b><br>Recruitment platform with a no-code form builder and automatic scoring.<br><sub>Next.js · Node.js · Prisma</sub></td>
+    <td width="50%" valign="top"><a href="https://github.com/fordi1/fordi-skill"><img src="assets/fordi-skill.png" alt="fordi-skill"></a><br><b><a href="https://github.com/fordi1/fordi-skill">fordi-skill</a></b><br>Claude Code skill that turns a raw idea into a clickable prototype.<br><sub>JavaScript · Tailwind CSS</sub></td>
+  </tr>
+</table>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [TorobJoo (ترب‌جو)](https://github.com/fordi1/torobjoo) | AI-powered in-person shopping assistant for Tehran malls: night mode, store routing, real-time seller chat · [Live Demo](https://torobjoo.liara.run) · [Video](https://github.com/fordi1/torobjoo/blob/main/docs/media/ZeroDay_TorobJoo_Demo.mp4) | Next.js 16, React 19, TypeScript, Docker |
-| [Hamyar (همیار)](https://github.com/fordi1/hamyar) | AI Agent & Model Context Protocol (MCP) orchestration platform for automated workflows | TypeScript, MCP, Node.js |
-| [Wallex Scalper (والکس)](https://github.com/fordi1/wallex) | Automated crypto trading engine & real-time analytics dashboard | Python, Streamlit, Docker |
-| [RTS – Resume Tracking System](https://github.com/fordi1/resume-form) | Recruitment platform: no-code form builder, automated scoring, employer dashboard · [Live demo](https://resume-form-seven.vercel.app) | Next.js, Node.js, Prisma, TypeScript |
-| [Azmon (طراح آزمون)](https://github.com/fordi1/azmon) | Offline Android app for designing exams and exporting print-ready PDFs · [Cafe Bazaar](https://cafebazaar.ir/app/com.amirfordi.azmon) | Kotlin |
-| [Sodor (صدور)](https://github.com/fordi1/sodor) | Offline-first invoicing app for small businesses, with barcode scanning · [Cafe Bazaar](https://cafebazaar.ir/app/ir.peymanafzaligorouh.sodoor.invoice) | Kotlin |
-| [fordi-skill](https://github.com/fordi1/fordi-skill) | Persian-first Claude Code skill: from raw idea to clickable prototype · 34 passing tests | JavaScript, Tailwind |
-| [voice-ai](https://github.com/fordi1/voice-ai) | Self-hosted voice AI stack behind my telephone voice assistant | Go |
+Also: [Wallex](https://github.com/fordi1/wallex), a crypto trading engine with a live dashboard (Python).
 
-## 💼 Client & product work
+## Client work
 
-- **[Jaabaan (جابان)](https://www.jaabaan.ir)**: online booking for salons, nail studios, massage and spa, with a customer app, staff panel, notifications and reviews
-- **[Zia Beauty (ضیابیوتی)](https://ziabeauty.ir)**: management dashboard for beauty specialists: appointments, client records, service history, revenue tracking
-- **Smartlux**: website for a digital agency (web design, SEO, apps, content)
-- **Behin Farmad (بهین فارمد)**: drug warehouse management system built around GMP requirements
-- **SMS auto-forward system**: automatic SMS forwarding for freight/logistics companies
-- **AI telephone responder**: voice assistant that answers business calls
-- **Google Maps data extractor**: bot that collects business listings into structured data
-- **FitStad (فیت‌استاد)**: fitness app for trainers and athletes
-- **Crypto scalping bot**: automated trading bot with AI-assisted analysis
-- **AI tooling**: Claude Code skills for product design, visual-language extraction, and a Persian design system
+- **[Jaabaan](https://www.jaabaan.ir)**: online booking for salons and spas
+- **[Zia Beauty](https://ziabeauty.ir)**: appointments and client records for beauty specialists
+- **Behin Farmad**: warehouse management for a pharmaceutical company
+- **Smartlux**: website for a digital agency
+- **FitStad**: fitness app for trainers and athletes
+- **SMS forwarding** for freight companies, and a **Google Maps data extractor**
 
-## 📫 Let's work together
+## Tools I use
 
-Open to full-stack, mobile and AI-automation projects. Message me via [fordi.ir](https://fordi.ir), [Telegram](https://t.me/amirfordi) or [LinkedIn](https://www.linkedin.com/in/hossein-dehkhodadadi/).
+| | |
+|---|---|
+| **AI and automation** | LLM APIs, agents, MCP, voice AI, CRM integration |
+| **Web** | Next.js, React, TypeScript, Node.js, Prisma, Tailwind CSS |
+| **Mobile** | Kotlin, Flutter |
+
+## Have a project in mind?
+
+Write to me on [Telegram](https://t.me/amirfordi) or send a message from [fordi.ir](https://www.fordi.ir/en/#contact).
