@@ -11,8 +11,6 @@ AI engineer and full-stack developer. I turn slow, manual work into software tha
 
 <p dir="rtl">سلام، فوردی هستم؛ مهندس هوش مصنوعی. کارهای دستی و تکراری کسب‌وکارها را به سیستم‌های خودکار تبدیل می‌کنم.</p>
 
-**[Website](https://www.fordi.ir/en/)** · **[LinkedIn](https://www.linkedin.com/in/amir-fordi/)** · **[Telegram](https://t.me/amirfordi)** · **[Instagram](https://www.instagram.com/forditube/)** · **[forditube@gmail.com](mailto:forditube@gmail.com)**
-
 ## Selected projects
 
 <table>
@@ -47,12 +45,10 @@ Also: [Wallex](https://github.com/fordi1/wallex), a crypto trading engine with a
 
 ## Tools I use
 
-| | |
-|---|---|
-| **AI and automation** | LLM APIs, agents, MCP, voice AI, CRM integration |
-| **Web** | Next.js, React, TypeScript, Node.js, Prisma, Tailwind CSS |
-| **Mobile** | Kotlin, Flutter |
+- **AI and automation**: LLM APIs, agents, MCP, voice AI, CRM integration
+- **Web**: Next.js, React, TypeScript, Node.js, Prisma, Tailwind CSS
+- **Mobile**: Kotlin, Flutter
 
 ## Have a project in mind?
 
-Write to me on [Telegram](https://t.me/amirfordi) or send a message from [fordi.ir](https://www.fordi.ir/en/#contact).
+**[Website](https://www.fordi.ir/en/)** · **[LinkedIn](https://www.linkedin.com/in/amir-fordi/)** · **[Telegram](https://t.me/amirfordi)** · **[Instagram](https://www.instagram.com/forditube/)** · **[forditube@gmail.com](mailto:forditube@gmail.com)**
